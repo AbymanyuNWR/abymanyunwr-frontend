@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================ -->
+  <!-- SEO METADATA -->
+  <!-- ============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>Digital Business & Technology Consultant | Abymanyunwr</title>
+  <meta name="title" content="Digital Business & Technology Consultant | Abymanyunwr">
+  <meta name="description" content="Membantu UMKM bertransformasi digital dengan AI Marketing, WhatsApp Selling, dan strategi digital. Konsultasi gratis!">
+  <meta name="keywords" content="digital marketing, business consultant, AI marketing, WhatsApp bisnis, transformasi digital, UMKM, SMEs Indonesia">
+  <meta name="author" content="Abymanyunwr">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English, Indonesian">
+  <meta name="revisit-after" content="7 days">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abymanyunwr.site/">
+  <meta property="og:title" content="Digital Business & Technology Consultant | Abymanyunwr">
+  <meta property="og:description" content="Membantu bisnis berkembang dengan sistem digital yang simple dan efektif">
+  <meta property="og:image" content="https://abymanyunwr.site/assets/og-image.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://abymanyunwr.site/">
+  <meta property="twitter:title" content="Digital Business & Technology Consultant | Abymanyunwr">
+  <meta property="twitter:description" content="Membantu bisnis berkembang dengan sistem digital yang simple">
+  <meta property="twitter:image" content="https://abymanyunwr.site/assets/og-image.jpg">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://abymanyunwr.site/">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50 5, 95 25, 95 75, 50 95, 5 75, 5 25' fill='none' stroke='%2300D9FF' stroke-width='8'/><circle cx='50' cy='50' r='15' fill='%237B2CBF'/></svg>">
+  
+  <!-- ============================================ -->
+  <!-- EXTERNAL RESOURCES -->
+  <!-- ============================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  
+  <!-- ============================================ -->
+  <!-- STYLESHEETS -->
+  <!-- ============================================ -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ============================================ -->
+  <!-- NAVIGATION -->
+  <!-- ============================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        Abymanyunwr
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#products" data-i18n="nav.products">Products</a></li>
+        <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li>
+          <div class="language-switch">
+            <button class="lang-btn active" data-lang="en" onclick="switchLanguage('en')">EN</button>
+            <button class="lang-btn" data-lang="id" onclick="switchLanguage('id')">ID</button>
+          </div>
+        </li>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- HERO SECTION -->
+  <!-- ============================================ -->
+  <section id="home" class="hero">
+    <canvas id="hero-canvas" class="hero-canvas"></canvas>
+    
+    <div class="hero-particles"></div>
+    
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text fade-in">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span data-i18n="hero.badge">Digital Business Expert</span>
+          </div>
+          
+          <h1 data-i18n="hero.headline">Boost Your Business with Simple Digital Systems</h1>
+          
+          <p class="hero-subtitle" data-i18n="hero.subheadline">
+            Helping 50+ SMEs Transform from Tech-Confused to Digital-Ready
+          </p>
+          
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="stat-value">50+</span>
+              <span class="stat-label">Businesses Helped</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-value">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-value">30%</span>
+              <span class="stat-label">Average Growth</span>
+            </div>
+          </div>
+          
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-primary whatsapp-btn" data-message="Halo, saya ingin konsultasi gratis" data-i18n="hero.cta">
+              <i class="fab fa-whatsapp"></i>
+              <span data-i18n="hero.cta">Free Consultation via WhatsApp</span>
+            </a>
+            <a href="#services" class="btn btn-secondary" data-i18n="hero.ctaSecondary">
+              <span data-i18n="hero.ctaSecondary">View My Services</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+          
+          <div class="hero-trust">
+            <span><i class="fas fa-shield-alt"></i> Trusted by 50+ Businesses</span>
+            <span><i class="fas fa-star"></i> 5.0 Rating</span>
+          </div>
+        </div>
+        
+        <div class="hero-image slide-in-right">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-card-inner">
+              <img src="assets/pp-2.png" alt="Abymanyunwr" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <div class="scroll-icon-3d">
+        <div class="hexagon-outer"></div>
+        <div class="hexagon-inner"></div>
+        <div class="arrow-down">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="scroll-line"></div>
+      </div>
+      <span>Scroll untuk tahu lebih banyak</span>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICE SELECTOR -->
+  <!-- ============================================ -->
+  <div class="service-selector-bar">
+    <div class="container">
+      <div class="selector-content">
+        <span>Cari layanan yang sesuai kebutuhan Anda:</span>
+        <div class="selector-group">
+          <select id="service-selector" class="service-select">
+            <option value="choose">Pilih Layanan...</option>
+            <option value="AI Marketing System">AI Marketing System</option>
+            <option value="WhatsApp Selling System">WhatsApp Selling System</option>
+            <option value="Iklan Digital">Iklan Digital</option>
+            <option value="Copywriting & Branding">Copywriting & Branding</option>
+          </select>
+          
+          <select id="budget-selector" class="service-select">
+            <option value="choose">Budget...</option>
+            <option value="< Rp 1jt">Kurang dari Rp 1 juta</option>
+            <option value="Rp 1-3jt">Rp 1 - 3 juta</option>
+            <option value="Rp 3-5jt">Rp 3 - 5 juta</option>
+            <option value="> Rp 5jt">Lebih dari Rp 5 juta</option>
+          </select>
+          
+          <a href="#" class="btn btn-primary service-cta whatsapp-btn" data-message="Halo, saya ingin konsultasi">
+            <i class="fab fa-whatsapp"></i> Konsultasi
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================================ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-image slide-in-left">
+          <div class="about-image-wrapper">
+            <div class="about-image-main">
+              <img src="assets/pp-2.png" alt="Abymanyunwr" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="about-image-accent"></div>
+          </div>
+          
+          <div class="about-stats-floating">
+            <div class="floating-stat">
+              <span class="floating-number" data-target="50" data-suffix="+">0</span>
+              <span class="floating-label">Clients</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-text fade-in">
+          <span class="section-tag" data-i18n="about.tag">Tentang Saya</span>
+          <h2 data-i18n="about.title">Helping Small Businesses <span class="text-gradient">Grow in the Digital Age</span></h2>
+          
+          <p class="about-description" data-i18n="about.description">
+            I believe technology isn't just for big companies. With the right understanding, SMEs can also leverage digital tools to increase revenue and efficiency.
+          </p>
+          
+          <p class="about-description" data-i18n="about.description2">
+            Since 2020, I've helped 50+ local businesses transform digitally in simple, budget-friendly ways.
+          </p>
+          
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Gratis konsultasi pertama</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Pendekatan personal</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Solusi sesuai budget</span>
+            </div>
+          </div>
+          
+          <div class="about-cta">
+            <a href="https://wa.me/6285171690141?text=Halo%20Mas%20Aby,%20saya%20baru%20saja%20melihat%20website%20Anda.%20Saya%20ingin%20berkenalan%20dan%20diskusi%20tentang%20bisnis%20saya." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i class="fas fa-user-plus"></i> Mari Berkenalan
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PAIN POINTS SECTION -->
+  <!-- ============================================ -->
+  <section id="pain-points" class="pain-points section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag" data-i18n="painPoints.tag">Masalah Umum</span>
+        <h2 data-i18n="painPoints.title">Are You Experiencing This?</h2>
+        <p data-i18n="painPoints.description">Common challenges faced by SMEs in the digital era</p>
+      </div>
+      
+      <div class="pain-grid">
+        <div class="pain-card fade-in" style="animation-delay: 0.1s;" data-pain="1">
+          <div class="pain-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 data-i18n="painPoints.items.1.title">Stuck at Same Revenue</h3>
+          <p data-i18n="painPoints.items.1.description">Business has been stagnant for months or even years</p>
+          <div class="pain-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="pain-card fade-in" style="animation-delay: 0.2s;" data-pain="2">
+          <div class="pain-icon">
+            <i class="fas fa-question-circle"></i>
+          </div>
+          <h3 data-i18n="painPoints.items.2.title">Confused About Technology</h3>
+          <p data-i18n="painPoints.items.2.description">Don't know where to start or which tools to use</p>
+          <div class="pain-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="pain-card fade-in" style="animation-delay: 0.3s;" data-pain="3">
+          <div class="pain-icon">
+            <i class="fas fa-wallet"></i>
+          </div>
+          <h3 data-i18n="painPoints.items.3.title">Limited Marketing Budget</h3>
+          <p data-i18n="painPoints.items.3.description">Want to market but constrained by budget</p>
+          <div class="pain-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="pain-card fade-in" style="animation-delay: 0.4s;" data-pain="4">
+          <div class="pain-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 data-i18n="painPoints.items.4.title">No Time for Content</h3>
+          <p data-i18n="painPoints.items.4.description">Always busy, can't create consistent content</p>
+          <div class="pain-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="pain-card fade-in" style="animation-delay: 0.5s;" data-pain="5">
+          <div class="pain-icon">
+            <i class="fas fa-store"></i>
+          </div>
+          <h3 data-i18n="painPoints.items.5.title">Hard to Compete Online</h3>
+          <p data-i18n="painPoints.items.5.description">Competitors are getting more customers</p>
+          <div class="pain-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+      
+      <div class="pain-cta fade-in">
+        <p>Tenang! Semua masalah ini bisa diatasi. <a href="#contact" class="whatsapp-btn" data-message="Saya mengalami masalah ini">Konsultasi sekarang</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICES SECTION -->
+  <!-- ============================================ -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag" data-i18n="services.tag">Layanan</span>
+        <h2 data-i18n="services.title">My Services</h2>
+        <p data-i18n="services.description">Digital solutions tailored for SMEs that are practical and results-oriented</p>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card fade-in" data-service="ai-marketing">
+          <div class="service-header">
+            <div class="service-icon">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="service-number">01</div>
+          </div>
+          <h3 data-i18n="services.items.1.title">AI Marketing System</h3>
+          <p data-i18n="services.items.1.description">Create content, captions, promotions, and marketing workflows faster using AI.</p>
+          
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> AI Content Generator</li>
+            <li><i class="fas fa-check"></i> Caption Templates</li>
+            <li><i class="fas fa-check"></i> Marketing Workflow</li>
+            <li><i class="fas fa-check"></i> Prompt Packs</li>
+          </ul>
+          
+          <a href="#" class="btn btn-secondary whatsapp-btn" data-message="Saya tertarik dengan AI Marketing System">
+            <i class="fab fa-whatsapp"></i> Konsultasi
+          </a>
+        </div>
+        
+        <div class="service-card fade-in" data-service="whatsapp" style="animation-delay: 0.1s;">
+          <div class="service-header">
+            <div class="service-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="service-number">02</div>
+          </div>
+          <h3 data-i18n="services.items.2.title">WhatsApp Selling System</h3>
+          <p data-i18n="services.items.2.description">Increase closing rates through chat, broadcast, auto-reply, and catalog.</p>
+          
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Auto Reply Setup</li>
+            <li><i class="fas fa-check"></i> Broadcast System</li>
+            <li><i class="fas fa-check"></i> Catalog Setup</li>
+            <li><i class="fas fa-check"></i> Follow Up Templates</li>
+          </ul>
+          
+          <a href="#" class="btn btn-secondary whatsapp-btn" data-message="Saya tertarik dengan WhatsApp Selling System">
+            <i class="fab fa-whatsapp"></i> Konsultasi
+          </a>
+        </div>
+        
+        <div class="service-card fade-in" data-service="ads" style="animation-delay: 0.2s;">
+          <div class="service-header">
+            <div class="service-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <div class="service-number">03</div>
+          </div>
+          <h3 data-i18n="services.items.3.title">Digital Ads for SMEs</h3>
+          <p data-i18n="services.items.3.description">Learn to advertise more effectively without wasting budget.</p>
+          
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Google Ads Setup</li>
+            <li><i class="fas fa-check"></i> Meta Ads Strategy</li>
+            <li><i class="fas fa-check"></i> Retargeting</li>
+            <li><i class="fas fa-check"></i> Analytics Setup</li>
+          </ul>
+          
+          <a href="#" class="btn btn-secondary whatsapp-btn" data-message="Saya tertarik dengan Digital Ads">
+            <i class="fab fa-whatsapp"></i> Konsultasi
+          </a>
+        </div>
+        
+        <div class="service-card fade-in" data-service="copywriting" style="animation-delay: 0.3s;">
+          <div class="service-header">
+            <div class="service-icon">
+              <i class="fas fa-pen-fancy"></i>
+            </div>
+            <div class="service-number">04</div>
+          </div>
+          <h3 data-i18n="services.items.4.title">Copywriting & Branding</h3>
+          <p data-i18n="services.items.4.description">Write compelling content that converts visitors to customers.</p>
+          
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Caption Writing</li>
+            <li><i class="fas fa-check"></i> Brand Story</li>
+            <li><i class="fas fa-check"></i> Product Descriptions</li>
+            <li><i class="fas fa-check"></i> Email Sequences</li>
+          </ul>
+          
+          <a href="#" class="btn btn-secondary whatsapp-btn" data-message="Saya tertarik dengan Copywriting & Branding">
+            <i class="fab fa-whatsapp"></i> Konsultasi
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PRODUCTS SECTION -->
+  <!-- ============================================ -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag" data-i18n="products.tag">Produk Digital</span>
+        <h2 data-i18n="products.title">Digital Products</h2>
+        <p data-i18n="products.description">Products designed to help SMEs scale their business independently</p>
+      </div>
+      
+      <div class="products-grid">
+        <div class="product-card fade-in" data-product="1" style="animation-delay: 0.1s;">
+          <div class="product-badge">Best Seller</div>
+          <div class="product-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <h3 data-i18n="products.items.1.title">Business Content Templates</h3>
+          <p data-i18n="products.items.1.description">Create promotional content without designing from scratch.</p>
+          <div class="product-features">
+            <span class="product-tag">50+ Templates</span>
+            <span class="product-tag">Social Media</span>
+            <span class="product-tag">Captions</span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">Rp 299.000</span>
+            <button class="btn btn-sm btn-primary whatsapp-btn" data-message="Saya tertarik dengan Template Konten Bisnis">
+              Pesan
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card fade-in" data-product="2" style="animation-delay: 0.2s;">
+          <div class="product-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h3 data-i18n="products.items.2.title">Culinary & F&B Package</h3>
+          <p data-i18n="products.items.2.description">Help food businesses look more professional on social media.</p>
+          <div class="product-features">
+            <span class="product-tag">Feed Templates</span>
+            <span class="product-tag">Menu Design</span>
+            <span class="product-tag">Promo Graphics</span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">Rp 349.000</span>
+            <button class="btn btn-sm btn-primary whatsapp-btn" data-message="Saya tertarik dengan Paket Kuliner">
+              Pesan
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card fade-in" data-product="3" style="animation-delay: 0.3s;">
+          <div class="product-icon">
+            <i class="fas fa-tshirt"></i>
+          </div>
+          <h3 data-i18n="products.items.3.title">Fashion & Skincare Kit</h3>
+          <p data-i18n="products.items.3.description">Help online shops look more aesthetic and trustworthy.</p>
+          <div class="product-features">
+            <span class="product-tag">Feed Templates</span>
+            <span class="product-tag">Captions</span>
+            <span class="product-tag">Photo Presets</span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">Rp 299.000</span>
+            <button class="btn btn-sm btn-primary whatsapp-btn" data-message="Saya tertarik dengan Fashion Kit">
+              Pesan
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card fade-in premium" data-product="4" style="animation-delay: 0.4s;">
+          <div class="product-badge">Premium</div>
+          <div class="product-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3 data-i18n="products.items.4.title">Premium Masterpack</h3>
+          <p data-i18n="products.items.4.description">Complete bundle with all templates, AI prompts, and systems.</p>
+          <div class="product-features">
+            <span class="product-tag">All Templates</span>
+            <span class="product-tag">AI Prompts</span>
+            <span class="product-tag">Bonus Consultation</span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">Rp 799.000</span>
+            <button class="btn btn-sm btn-primary whatsapp-btn" data-message="Saya tertarik dengan Masterpack">
+              Pesan
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="products-note fade-in">
+        <p><i class="fas fa-info-circle"></i> Semua produk bisa dipesan via WhatsApp. Saya akan kirimkan file setelah pembayaran dikonfirmasi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- BOOKING CALENDAR SECTION -->
+  <!-- ============================================ -->
+  <section id="booking" class="booking section">
+    <div class="container">
+      <div class="booking-content">
+        <div class="booking-text fade-in">
+          <span class="section-tag">Booking</span>
+          <h2>Jadwalkan Konsultasi Sekarang</h2>
+          <p>Pilih tanggal yang tersedia untuk konsultasi via WhatsApp. Gratis untuk sesi pertama!</p>
+          
+          <div class="booking-features">
+            <div class="booking-feature">
+              <i class="fas fa-video"></i>
+              <div>
+                <h4>Video Call / Chat</h4>
+                <p>Sesuai kebutuhan Anda</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>30-60 Menit</h4>
+                <p>Durasi fleksibel</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <i class="fas fa-gift"></i>
+              <div>
+                <h4>Gratis</h4>
+                <p>Sesi pertama tanpa biaya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="booking-calendar fade-in" id="booking-calendar">
+          <!-- Calendar will be rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TESTIMONIALS SECTION -->
+  <!-- ============================================ -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag" data-i18n="testimonials.tag">Testimoni</span>
+        <h2 data-i18n="testimonials.title">What My Clients Say</h2>
+        <p data-i18n="testimonials.description">Real results from businesses I've helped transform</p>
+      </div>
+      
+      <div class="testimonials-carousel">
+        <div class="testimonial-card active">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <span>B</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Budi Santoso</h4>
+              <span>Toko Oleh-Oleh Jakarta</span>
+            </div>
+          </div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Saya awalnya tidak paham cara berjualan online. Sekarang omset naik 30% dalam 3 bulan. Sistem WA yang dibikin sangat membantu!"</p>
+          <div class="testimonial-result">
+            <span class="result-label">Revenue Increase:</span>
+            <span class="result-value">+30%</span>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <span>S</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Siti Rahayu</h4>
+              <span>Cafe Kopi Seduh Bandung</span>
+            </div>
+          </div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Sekarang punya sistem WA yang membantu follow-up customer. Gak ada yang kebuang lupa lagi. Customer loyal naik drastis!"</p>
+          <div class="testimonial-result">
+            <span class="result-label">New Customers:</span>
+            <span class="result-value">+50</span>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">
+              <span>A</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Andy Wijaya</h4>
+              <span>Online Shop Fashion</span>
+            </div>
+          </div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Template konten sangat membantu! Sekarang produktif posting setiap hari tanpa pusing. Engagement naik 80%."</p>
+          <div class="testimonial-result">
+            <span class="result-label">Engagement:</span>
+            <span class="result-value">+80%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FAQ SECTION -->
+  <!-- ============================================ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag" data-i18n="faq.tag">FAQ</span>
+        <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+        <p data-i18n="faq.description">Answers to common questions from SMEs about digital transformation</p>
+      </div>
+      
+      <div class="faq-search fade-in">
+        <i class="fas fa-search"></i>
+        <input type="text" id="faq-search" placeholder="Cari pertanyaan..." data-i18n-placeholder="faq.search">
+      </div>
+      
+      <div class="faq">
+        <div class="faq-item fade-in">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.1.question">Is this suitable for small businesses?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.1.answer">Absolutely! I focus on helping SMEs because I understand their challenges. Solutions are designed to be practical and budget-friendly.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in" style="animation-delay: 0.1s;">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.2.question">How long until I see results?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.2.answer">It depends on your situation, but typically 1-3 months you can see improvements. We work step-by-step so you can track progress.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in" style="animation-delay: 0.2s;">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.3.question">Do I need technical skills?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.3.answer">Not at all! I provide easy-to-understand training, step-by-step guidance. No tech expertise needed.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in" style="animation-delay: 0.3s;">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.4.question">Is the technology expensive?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.4.answer">Not always. I help you choose tools that match your budget - starting from free or affordable options first.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in" style="animation-delay: 0.4s;">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.5.question">Do we have to do online meetings?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.5.answer">We can start with WhatsApp chat for initial discussion. If needed, we can proceed to video calls.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in" style="animation-delay: 0.5s;">
+          <div class="faq-question">
+            <h3 data-i18n="faq.items.6.question">What if I'm too busy?</h3>
+            <div class="faq-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p data-i18n="faq.items.6.answer">I set up systems that are simple to maintain. You don't need to spend hours managing your digital presence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CTA SECTION -->
+  <!-- ============================================ -->
+  <section id="contact" class="cta section">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <div class="cta-glow"></div>
+        
+        <h2 data-i18n="cta.title">Ready to Boost Your Business?</h2>
+        <p data-i18n="cta.description">First consultation is free - no obligations</p>
+        
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-primary whatsapp-btn" data-message="Halo, saya ingin konsultasi gratis">
+            <i class="fab fa-whatsapp"></i>
+            <span data-i18n="cta.cta">Chat on WhatsApp Now</span>
+          </a>
+        </div>
+        
+        <div class="cta-features">
+          <div class="cta-feature">
+            <i class="fas fa-check"></i>
+            <span>Respons cepat</span>
+          </div>
+          <div class="cta-feature">
+            <i class="fas fa-check"></i>
+            <span>Konsultasi gratis</span>
+          </div>
+          <div class="cta-feature">
+            <i class="fas fa-check"></i>
+            <span>Tanpa komitmen</span>
+          </div>
+        </div>
+        
+        <p class="cta-note" data-i18n="cta.note">Usually responds within 1x24 hours</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            Abymanyunwr
+          </a>
+          <p data-i18n="footer.brand.tagline">Membantu bisnis bertumbuh di era digital</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.links.title">Services</h4>
+          <ul>
+            <li><a href="#services">AI Marketing</a></li>
+            <li><a href="#services">WhatsApp Selling</a></li>
+            <li><a href="#services">Digital Ads</a></li>
+            <li><a href="#services">Copywriting</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.products.title">Products</h4>
+          <ul>
+            <li><a href="#products">Content Templates</a></li>
+            <li><a href="#products">F&B Package</a></li>
+            <li><a href="#products">Fashion Kit</a></li>
+            <li><a href="#products">Masterpack</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.contact.title">Contact</h4>
+          <ul>
+            <li>
+              <a href="#" class="whatsapp-btn" data-message="Halo, saya ingin konsultasi">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hello@digitalpro.site">
+                <i class="fas fa-envelope"></i> Email
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 Abymanyunwr. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- ============================================ -->
+  <!-- BACK TO TOP BUTTON -->
+  <!-- ============================================ -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================ -->
+  <!-- SCRIPTS -->
+  <!-- ============================================ -->
+  
+  <!-- API Configuration - Set your Laravel backend URL here -->
+  <script>
+    // For production, set your Laravel app URL here
+    // Example: 'https://your-app.onrender.com/api/v1'
+    window.API_BASE_URL = window.location.hostname === 'localhost' 
+      ? 'http://localhost:8000/api/v1' 
+      : 'https://your-laravel-app.onrender.com/api/v1';
+  </script>
+  
+  <!-- Debug Utilities (remove in production) -->
+  <script src="js/debug-utils.js"></script>
+  
+  <!-- API Integration -->
+  <script src="js/api-integration.js?v=1.1"></script>
+  
+  <!-- Page Tracker -->
+  <script src="js/page-tracker.js?v=1.1"></script>
+  
+  <!-- Main Application -->
+  <script src="js/main.js?v=1.1"></script>
+  
+  <!-- Initialize after all scripts loaded -->
+  <script>
+    // Run diagnostics after page load
+    window.addEventListener('load', function() {
+      console.log('%c🚀 Abymanyunwr Website Ready!', 'color: #00D9FF; font-size: 18px; font-weight: bold;');
+      console.log('%cType Debug.report() for diagnostics', 'color: #6B6B6B;');
+    });
+  </script>
+</body>
+</html>

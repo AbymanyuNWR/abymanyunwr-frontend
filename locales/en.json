@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Digital Business Expert",
+    "headline": "Boost Your Business with Simple Digital Systems",
+    "subheadline": "Helping 50+ SMEs Transform from Tech-Confused to Digital-Ready",
+    "cta": "Free Consultation via WhatsApp",
+    "ctaSecondary": "View My Services"
+  },
+  "serviceSelector": {
+    "choose": "Select Service...",
+    "budget": "Budget Range"
+  },
+  "about": {
+    "tag": "About Me",
+    "title": "Helping Small Businesses Grow in the Digital Age",
+    "description": "I believe technology isn't just for big companies. With the right understanding, SMEs can also leverage digital tools to increase revenue and efficiency. Since 2020, I've helped 50+ local businesses transform digitally in simple, budget-friendly ways.",
+    "description2": "My mission is to help small business owners understand and use technology without fear, with practical solutions that match their resources."
+  },
+  "painPoints": {
+    "tag": "Common Problems",
+    "title": "Are You Experiencing This?",
+    "description": "Common challenges faced by SMEs in the digital era that we can help solve",
+    "items": {
+      "1": {
+        "title": "Stuck at Same Revenue",
+        "description": "Business has been stagnant for months or even years without growth"
+      },
+      "2": {
+        "title": "Confused About Technology",
+        "description": "Don't know where to start or which tools are right for your business"
+      },
+      "3": {
+        "title": "Limited Marketing Budget",
+        "description": "Want to market but constrained by limited budget and resources"
+      },
+      "4": {
+        "title": "No Time for Content",
+        "description": "Always busy, can't find time to create consistent content"
+      },
+      "5": {
+        "title": "Hard to Compete Online",
+        "description": "Competitors are getting more customers while you're left behind"
+      }
+    }
+  },
+  "services": {
+    "tag": "Services",
+    "title": "My Services",
+    "description": "Digital solutions tailored for SMEs that are practical and results-oriented",
+    "items": {
+      "1": {
+        "title": "AI Marketing System",
+        "description": "Create content, captions, promotions, and marketing workflows faster using AI. Easily developed into e-books, prompt packs, and digital templates."
+      },
+      "2": {
+        "title": "WhatsApp Selling System",
+        "description": "Increase closing rates through chat, broadcast, auto-reply, follow-up, and WA Business catalog. Perfect for SMEs where WhatsApp is the main sales channel."
+      },
+      "3": {
+        "title": "Digital Ads for SMEs",
+        "description": "Learn to advertise more effectively on Google Ads, Meta Ads, retargeting without wasting budget. Focus on targeted local advertising."
+      },
+      "4": {
+        "title": "Copywriting & Branding",
+        "description": "Write compelling captions, product descriptions, headlines, and storytelling. Evergreen product since every business needs sales copy."
+      }
+    }
+  },
+  "products": {
+    "tag": "Digital Products",
+    "title": "Digital Products",
+    "description": "Products designed to help SMEs scale their business independently",
+    "items": {
+      "1": {
+        "title": "Business Content Templates",
+        "description": "Create promotional content without designing from scratch. Quick to produce, easy to sell, suitable for various local businesses.",
+        "features": ["50+ Templates", "Social Media", "Captions"]
+      },
+      "2": {
+        "title": "Culinary & F&B Package",
+        "description": "Help food businesses look more professional on social media and marketplaces. Niche is wide and content needs are recurring.",
+        "features": ["Feed Templates", "Menu Design", "Promo Graphics"]
+      },
+      "3": {
+        "title": "Fashion & Skincare Kit",
+        "description": "Help online shops look more aesthetic, organized, and trustworthy. Perfect for visual products.",
+        "features": ["Feed Templates", "Captions", "Photo Presets"]
+      },
+      "4": {
+        "title": "Premium Masterpack",
+        "description": "High-value bundled product combining templates, e-books, AI prompts, checklists, and complete systems.",
+        "features": ["All Templates", "AI Prompts", "Bonus Consultation"]
+      }
+    }
+  },
+  "testimonials": {
+    "tag": "Testimonials",
+    "title": "What My Clients Say",
+    "description": "Real results from businesses I've helped transform"
+  },
+  "faq": {
+    "tag": "FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Answers to common questions from SMEs about digital transformation",
+    "search": "Search questions...",
+    "items": {
+      "1": {
+        "question": "Is this suitable for small businesses?",
+        "answer": "Absolutely! I focus on helping SMEs because I understand their challenges. Solutions are designed to be practical and budget-friendly."
+      },
+      "2": {
+        "question": "How long until I see results?",
+        "answer": "It depends on your situation, but typically 1-3 months you can see improvements. We work step-by-step so you can track progress."
+      },
+      "3": {
+        "question": "Do I need technical skills?",
+        "answer": "Not at all! I provide easy-to-understand training, step-by-step guidance. No tech expertise needed."
+      },
+      "4": {
+        "question": "Is the technology expensive?",
+        "answer": "Not always. I help you choose tools that match your budget - starting from free or affordable options first."
+      },
+      "5": {
+        "question": "Do we have to do online meetings?",
+        "answer": "We can start with WhatsApp chat for initial discussion. If needed, we can proceed to video calls."
+      },
+      "6": {
+        "question": "What if I'm too busy?",
+        "answer": "I set up systems that are simple to maintain. You don't need to spend hours managing your digital presence."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Boost Your Business?",
+    "description": "First consultation is free - no obligations",
+    "cta": "Chat on WhatsApp Now",
+    "note": "Usually responds within 1x24 hours"
+  },
+  "footer": {
+    "brand": {
+      "tagline": "Helping SMEs grow in the digital era"
+    },
+    "links": {
+      "title": "Services"
+    },
+    "products": {
+      "title": "Products"
+    },
+    "contact": {
+      "title": "Contact"
+    },
+    "social": {
+      "title": "Follow Me"
+    },
+    "copyright": "© 2026 Abymanyunwr. All rights reserved."
+  },
+  "booking": {
+    "title": "Schedule Consultation Now",
+    "description": "Choose an available date for WhatsApp consultation. First session is free!"
+  }
+}

@@ -1,0 +1,6 @@
+laravel-backend/
+whatsapp-service/
+node_modules/
+.env
+.env.*
+vendor/

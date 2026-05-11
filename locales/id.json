@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "products": "Produk",
+    "testimonials": "Testimoni",
+    "faq": "FAQ",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "badge": "Ahli Digital Business",
+    "headline": "Tingkatkan Bisnis Anda dengan Sistem Digital yang Simple",
+    "subheadline": "Membantu 50+ UMKM Bertransformasi dari Bingung Teknologi jadi Digital-Ready",
+    "cta": "Konsultasi Gratis via WhatsApp",
+    "ctaSecondary": "Lihat Layanan Saya"
+  },
+  "serviceSelector": {
+    "choose": "Pilih Layanan...",
+    "budget": "Budget"
+  },
+  "about": {
+    "tag": "Tentang Saya",
+    "title": "Membantu Bisnis Kecil Tumbuh di Era Digital",
+    "description": "Saya percaya bahwa teknologi bukan hanya untuk perusahaan besar. Dengan pemahaman yang tepat, UMKM juga bisa memanfaatkan digital tools untuk meningkatkan omset dan efisiensi. Sejak 2020, saya telah membantu 50+ bisnis lokal untuk bertransformasi digital dengan cara yang simple dan sesuai budget.",
+    "description2": "Misi saya adalah membantu pemilik bisnis kecil memahami dan menggunakan teknologi tanpa rasa takut, dengan solusi praktis yang sesuai dengan sumber daya mereka."
+  },
+  "painPoints": {
+    "tag": "Masalah Umum",
+    "title": "Apakah Anda Mengalami Ini?",
+    "description": "Tantangan umum yang dihadapi UMKM di era digital yang bisa kami bantu selesaikan",
+    "items": {
+      "1": {
+        "title": "Bisnis Stuck di Tempat",
+        "description": "Usaha tidak berkembang selama berbulan-bulan bahkan bertahun-tahun"
+      },
+      "2": {
+        "title": "Bingung Teknologi",
+        "description": "Tidak tahu harus mulai dari mana atau tools mana yang tepat untuk bisnis"
+      },
+      "3": {
+        "title": "Budget Marketing Terbatas",
+        "description": "Ingin marketing tapi terkendala budget dan sumber daya yang minim"
+      },
+      "4": {
+        "title": "Tidak Punya Waktu untuk Konten",
+        "description": "Selalu sibuk, tidak sempat membuat konten yang konsisten"
+      },
+      "5": {
+        "title": "Sulit Bersaing Online",
+        "description": "Competitor semakin banyak yang online, kita semakin tertinggal"
+      }
+    }
+  },
+  "services": {
+    "tag": "Layanan",
+    "title": "Layanan Saya",
+    "description": "Solusi digital yang disesuaikan untuk UMKM yang praktis dan berorientasi hasil",
+    "items": {
+      "1": {
+        "title": "AI Marketing System",
+        "description": "Membantu membuat konten, caption, promosi, dan workflow marketing lebih cepat menggunakan AI. Mudah dikembangkan menjadi e-book, prompt pack, dan template digital."
+      },
+      "2": {
+        "title": "WhatsApp Selling System",
+        "description": "Membantu meningkatkan closing lewat chat, broadcast, auto reply, follow up, dan katalog WA Business. Cocok karena WhatsApp adalah channel utama jualan banyak UMKM."
+      },
+      "3": {
+        "title": "Iklan Digital UMKM",
+        "description": "Membantu memahami cara beriklan lebih terarah di Google Ads, Meta Ads, retargeting tanpa membuang budget. Fokus pada iklan lokal yang tertarget."
+      },
+      "4": {
+        "title": "Copywriting & Branding",
+        "description": "Membantu menulis caption, deskripsi produk, headline, dan storytelling yang meyakinkan. Produk evergreen karena semua bisnis butuh kata-kata jualan."
+      }
+    }
+  },
+  "products": {
+    "tag": "Produk Digital",
+    "title": "Produk Digital",
+    "description": "Produk yang dirancang untuk membantu UMKM mengembangkan bisnis secara mandiri",
+    "items": {
+      "1": {
+        "title": "Template Konten Bisnis",
+        "description": "Membantu pemilik bisnis membuat konten promosi tanpa harus desain dari nol. Produk cepat dibuat, mudah dijual, cocok untuk berbagai jenis usaha lokal.",
+        "features": ["50+ Template", "Sosmed", "Caption"]
+      },
+      "2": {
+        "title": "Paket Kuliner & F&B",
+        "description": "Membantu warung, bisnis minuman, catering, dan penjual makanan tampil lebih profesional di media sosial dan marketplace. Nichenya luas dan kebutuhan konten terus berulang.",
+        "features": ["Template Feed", "Desain Menu", "Grafis Promo"]
+      },
+      "3": {
+        "title": "Fashion & Skincare Kit",
+        "description": "Membantu online shop membuat tampilan brand lebih estetik, rapi, dan dipercaya pembeli. Cocok untuk produk visual.",
+        "features": ["Template Feed", "Caption", "Preset Foto"]
+      },
+      "4": {
+        "title": "Paket Premium/Masterpack",
+        "description": "Produk lanjutan bernilai tinggi yang menggabungkan template, e-book, prompt AI, checklist, dan sistem lengkap dalam satu paket besar.",
+        "features": ["Semua Template", "Prompt AI", "Bonus Konsultasi"]
+      }
+    }
+  },
+  "testimonials": {
+    "tag": "Testimoni",
+    "title": "Apa Kata Klien Saya",
+    "description": "Hasil nyata dari bisnis yang telah saya bantu transformasikan"
+  },
+  "faq": {
+    "tag": "FAQ",
+    "title": "Pertanyaan yang Sering Diajukan",
+    "description": "Jawaban untuk pertanyaan umum dari UMKM tentang transformasi digital",
+    "search": "Cari pertanyaan...",
+    "items": {
+      "1": {
+        "question": "Apakah cocok untuk bisnis kecil?",
+        "answer": "Tentu! Saya fokus membantu UMKM karena memahami tantangannya. Solusi dirancang agar praktis dan sesuai budget."
+      },
+      "2": {
+        "question": "Berapa lama sampai dapat hasil?",
+        "answer": "Tergantung kondisinya, tapi biasanya 1-3 bulan sudah ada improvement. Kita kerja step-by-step jadi bisa memantau progress."
+      },
+      "3": {
+        "question": "Apakah butuh skill teknologi?",
+        "answer": "Sama sekali tidak! Saya sediakan training yang easy dipahami, step-by-step. Tidak perlu keahlian teknis."
+      },
+      "4": {
+        "question": "Apakah teknologi mahal?",
+        "answer": "Tidak selalu. Saya bantu pilih tools yang sesuai budget - mulai dari yang gratis atau murah dulu."
+      },
+      "5": {
+        "question": "Apakah harus online meeting?",
+        "answer": "Bisa chat WhatsApp dulu untuk diskusi awal, baru lanjut ke meeting jika perlu."
+      },
+      "6": {
+        "question": "Bagaimana kalau tidak punya waktu?",
+        "answer": "Saya bantu setup yang simple, tidak perlu banyak waktu untuk maintenance. Sistem yang mudah di-maintain."
+      }
+    }
+  },
+  "cta": {
+    "title": "Siap Tingkatkan Bisnis Anda?",
+    "description": "Konsultasi pertama Gratis - Tidak ada kewajiban",
+    "cta": "Chat via WhatsApp Sekarang",
+    "note": "Biasanya balas dalam 1x24 jam"
+  },
+  "footer": {
+    "brand": {
+      "tagline": "Membantu UMKM tumbuh di era digital"
+    },
+    "links": {
+      "title": "Layanan"
+    },
+    "products": {
+      "title": "Produk"
+    },
+    "contact": {
+      "title": "Kontak"
+    },
+    "social": {
+      "title": "Ikuti Saya"
+    },
+    "copyright": "© 2026 Abymanyunwr. Semua hak dilindungi."
+  },
+  "booking": {
+    "title": "Jadwalkan Konsultasi Sekarang",
+    "description": "Pilih tanggal yang tersedia untuk konsultasi via WhatsApp. Gratis untuk sesi pertama!"
+  }
+}
